@@ -249,13 +249,13 @@ The following controls must be implemented:
 - Data Protection	| Azure Backup
 - Recovery	| Azure Site Recovery
 
-#8. Governance Requirements
+# 8. Governance Requirements
 
-The following governance standards shall be followed:
+## The following governance standards shall be followed:
 
-## Resource Naming Convention
+### Resource Naming Convention
 
-All resources shall follow the naming format:
+#### All resources shall follow the naming format:
 ```
 <resource-type>-lexcorp-prod
 ```
