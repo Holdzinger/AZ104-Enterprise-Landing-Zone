@@ -198,7 +198,7 @@ Microsoft-managed encryption is applied automatically to Azure storage services 
 #### The following security controls were validated during implementation:
 
 - Control	StatusAzure Bastion Deployment	: Implemented
-- Network Security Groups	: Implemented
+- Network Security Groups	| Implemented
 - Azure Key Vault	| Implemented
 - Key Vault RBAC	| Enabled
 - Soft Delete Protection	| Enabled
