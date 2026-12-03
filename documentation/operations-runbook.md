@@ -125,10 +125,10 @@ Recovery Services Vault
 
 #### Item	| Expected
 
-Daily Backup	| Successful
-Recovery Points	| Available
-Retention Policy	| Active
-Monitoring Alerts	| Functional
+- Daily Backup	| Successful
+- Recovery Points	| Available
+- Retention Policy	| Active
+- Monitoring Alerts	| Functional
 
 
 ## 5.2 Review Cost Management
