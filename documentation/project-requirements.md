@@ -11,6 +11,7 @@
 ### The solution must meet the following business requirements:
 
 #### Requirement ID	| Requirement	| Description
+
 - BR-01	| High Availability	| Business services must remain available and resilient against localized failures.
 - BR-02	| Disaster Recovery	| Critical workloads must be recoverable in the event of a regional outage.
 - BR-03	| Secure Administration	| Administrative access must be secured and not exposed directly to the public internet.
@@ -29,34 +30,49 @@
 The following components are included within the project:
 
 #### Compute
+
 - Azure Virtual Machine
 - ubuntu Linux Server workload hosting
+
 #### Networking
+
 - Virtual Network (VNet)
 - Dedicated subnets
 - Network Security Groups (NSGs)
 - Private network communication
+
 #### Security
+
 - Azure Bastion
 - Azure Key Vault
 - Azure Role-Based Access Control (RBAC)
+
 #### Monitoring
+
 - Azure Monitor
 - Log Analytics Workspace
 - Performance and health monitoring
+
 #### Backup and Recovery
+
 - Azure Backup
 - Recovery Services Vault
+
 #### Disaster Recovery
+
 - Azure Site Recovery (ASR)
 - Cross-region replication
 - Failover capability
+
 #### Management and Governance
+
 - Resource Groups
 - Resource tagging
 - Naming conventions
 - Cost analysis
+
 #### Automation
+
 - Bicep templates
 - Parameterized deployments
 
@@ -80,6 +96,7 @@ The following items are not included within this implementation:
 A ubuntu Linux Server virtual machine must be deployed within Azure and act as the primary workload.
 
 #### Acceptance Criteria
+
 - VM successfully provisioned
 - Accessible through Azure Bastion
 - Protected by NSG rules
@@ -90,6 +107,7 @@ A ubuntu Linux Server virtual machine must be deployed within Azure and act as t
 A virtual network must be implemented with dedicated subnets.
 
 #### Acceptance Criteria
+
 - VNet successfully deployed
 - Subnets configured correctly
 - NSGs applied
@@ -100,6 +118,7 @@ A virtual network must be implemented with dedicated subnets.
 Administrative access must not rely on public RDP exposure.
 
 #### Acceptance Criteria
+
 - Azure Bastion deployed
 - RDP port not publicly exposed
 - Successful management connection established
@@ -109,6 +128,7 @@ Administrative access must not rely on public RDP exposure.
 Infrastructure monitoring must be implemented.
 
 #### Acceptance Criteria
+
 - Log Analytics Workspace deployed
 - Azure Monitor configured
 - VM reporting performance metrics
@@ -119,6 +139,7 @@ Infrastructure monitoring must be implemented.
 Sensitive information must be stored securely.
 
 #### Acceptance Criteria
+
 - Azure Key Vault deployed
 - RBAC enabled
 - Soft Delete enabled
@@ -129,6 +150,7 @@ Sensitive information must be stored securely.
 Workloads must be protected using Azure Backup.
 
 #### Acceptance Criteria
+
 - Recovery Services Vault deployed
 - Backup policy configured
 - Successful backup completion
@@ -139,6 +161,7 @@ Workloads must be protected using Azure Backup.
 The solution must support workload recovery in a secondary Azure region.
 
 #### Acceptance Criteria
+
 - Azure Site Recovery configured
 - Replication healthy
 - Initial failover completed successfully
@@ -149,20 +172,26 @@ The solution must support workload recovery in a secondary Azure region.
 Core infrastructure components must be deployable through Bicep templates.
 
 #### Acceptance Criteria
+
 - Main deployment template created
 - Modules structured logically
 - Parameter file included
 - Validation successful
 
 # 5. Non-Functional Requirements
+
 ### Availability
+
 #### Requirement	| Target
+
 - VM Availability	| 99.9% or higher
 - Backup Availability	| Azure managed service SLA
 - Monitoring Availability	Continuous collection
 
 ### Performance
+
 #### Requirement | Target
+
 - Monitoring Data Collection	| Near Real-Time
 - Backup Execution	| Daily Schedule
 - Replication Health	| Continuous
@@ -199,6 +228,7 @@ The environment must be easy to manage through:
 # 6. Disaster Recovery Requirements
 
 #### Requirement	| Objective
+
 - Recovery Point Objective (RPO)	| Less than 15 minutes
 - Recovery Time Objective (RTO)	| Less than 4 hours
 - Replication	| Continuous replication to secondary region
@@ -210,12 +240,13 @@ The environment must be easy to manage through:
 The following controls must be implemented:
 
 #### Control Area	| Requirement
-- Identity Management	|Azure RBAC
-- Administrative Access	|Azure Bastion
-- Secret Management	|Azure Key Vault
-- Network Security	|NSGs
-- Monitoring	|Azure Monitor
-- Data Protection	|Azure Backup
+
+- Identity Management	| Azure RBAC
+- Administrative Access	| Azure Bastion
+- Secret Management	| Azure Key Vault
+- Network Security	| NSGs
+- Monitoring	| Azure Monitor
+- Data Protection	| Azure Backup
 - Recovery	| Azure Site Recovery
 
 #8. Governance Requirements
@@ -238,6 +269,7 @@ Examples:
 - Resource Tagging
 
 #### Tag	| Example
+
 - Environment	| Production
 - Project	| LexCorp DR Project
 - Owner	| Alex Holdzinger
@@ -269,20 +301,20 @@ The following assumptions apply:
 
 The project will be considered successful when:
 
-✅ Core Azure infrastructure is deployed successfully.
+- Core Azure infrastructure is deployed successfully.
 
-✅ Secure administrative access is established through Azure Bastion.
+- Secure administrative access is established through Azure Bastion.
 
-✅ Azure Monitor and Log Analytics collect operational data.
+- Azure Monitor and Log Analytics collect operational data.
 
-✅ Azure Backup creates successful recovery points.
+- Azure Backup creates successful recovery points.
 
-✅ Azure Site Recovery replicates workloads and supports failover.
+- Azure Site Recovery replicates workloads and supports failover.
 
-✅ Azure Key Vault securely stores sensitive information.
+- Azure Key Vault securely stores sensitive information.
 
-✅ Infrastructure deployment is documented through Bicep templates.
+- Infrastructure deployment is documented through Bicep templates.
 
-✅ Operational and implementation documentation is completed.
+- Operational and implementation documentation is completed.
 
-✅ Validation evidence and screenshots confirm successful deployment and functionality.
+- Validation evidence and screenshots confirm successful deployment and functionality.
